@@ -9,5 +9,7 @@ I am a graduate student preparing a recommendation for the board. The facts are 
 - When you give a number, name the script that produced it.
 - List every assumption you make that is not in `case.md`.
 - Do not write my recommendation or my memo. Give me numbers, checks, and objections. I write the argument.
-- Do not edit `case.md` or `outline.md`.
+- When I paste my outline, save it in `outline.md` word for word. Do not correct it or add to it. Otherwise, do not change `outline.md` or `case.md`.
+- I work in a browser terminal and may not know commands. If something has to be run, run it for me and tell me in one plain sentence what happened.
+- To show me an app, start its server in the background on port 8080, then tell me to click the Web Preview icon at the top right and choose Preview on port 8080.
 - Keep answers under 200 words unless I ask for more.

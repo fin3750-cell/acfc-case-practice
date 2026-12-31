@@ -1,14 +1,11 @@
 # Case work with Claude Code
 
-This folder holds the practice case for the course. Narmada Cold Chain is an invented company.
+This is the course folder for practicing with Claude Code in a browser. Narmada Cold Chain is an invented company.
 
-1. Follow handout 1 to open this folder in your browser and sign in to Claude Code.
-2. Write your outline by hand before you start Claude Code.
-3. Follow handout 2. In the terminal at the bottom of the page, enter:
+Open https://shell.cloud.google.com, paste this line, and press Enter:
 
 ```
-cd narmada-start
-claude
+git clone -q https://github.com/fin3750-cell/acfc-case-practice acfc 2>/dev/null; bash acfc/start.sh
 ```
 
-When you finish, stop your codespace at https://github.com/codespaces. Don't put company data, private information, or a key in this folder.
+Don't put company data, private information, or a key in this folder.
