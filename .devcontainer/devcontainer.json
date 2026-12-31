@@ -10,6 +10,7 @@
     "8000": { "label": "Your app", "onAutoForward": "notify" }
   },
   "customizations": {
+    "vscode": { "settings": { "chat.disableAIFeatures": true } },
     "codespaces": { "openFiles": ["README.md"] }
   }
 }
