@@ -9,7 +9,7 @@ if ! command -v claude >/dev/null; then
   curl -fsSL https://claude.ai/install.sh | bash >/tmp/acfc-install.log 2>&1
 fi
 if ! command -v claude >/dev/null; then
-  echo "The setup did not finish. Paste the same command again. If it fails twice, send Professor Wells this message:"
+  echo "The setup did not finish. Paste the same command again. If it fails twice, send your professor this message:"
   tail -5 /tmp/acfc-install.log
   exit 1
 fi
